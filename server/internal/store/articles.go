@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"fmt"
 
-	"ap-scraper/internal/model"
+	"ap/internal/model"
 )
 
 // QueryAll returns articles ordered by posted time, optionally filtered by hidden status.

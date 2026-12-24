@@ -1,4 +1,4 @@
-module ap-scraper
+module ap
 
 go 1.25.0
 

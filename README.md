@@ -1,4 +1,4 @@
-# AP Scraper
+# AP
 
 Go service that collects AP news articles from AP's RSS feeds (International News, U.S. News, Politics, Business & Finance), normalizes metadata, stores them in local SQLite, and serves them over HTTP. A built-in scheduler re-checks the feeds on a fixed interval.
 
@@ -34,7 +34,7 @@ The database and web UI directory are resolved relative to the repository root (
 
 ## Docker (prod-style local run)
 
-`./bin/reload-docker-prod.sh` builds the app image (`ap-scraper:prod`), stops/removes any existing `ap-scraper` container, and starts a fresh one with:
+`./bin/reload-docker-prod.sh` builds the app image (`ap:prod`), stops/removes any existing `ap` container, and starts a fresh one with:
 
 - Port mapping: `8081:8081`
 - Volume mounts:

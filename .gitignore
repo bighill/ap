@@ -1,5 +1,3 @@
 server/data/**
 !server/data/.gitkeep
 server/tmp/**
-/ap-scraper
-server/ap-scraper

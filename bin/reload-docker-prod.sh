@@ -2,8 +2,8 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-IMAGE_NAME="ap-scraper:prod"
-CONTAINER_NAME="ap-scraper"
+IMAGE_NAME="ap:prod"
+CONTAINER_NAME="ap"
 
 mkdir -p "${ROOT_DIR}/server/data"
 

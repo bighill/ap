@@ -5,8 +5,8 @@ import (
 	"log"
 	"time"
 
-	"ap-scraper/internal/jobs"
-	"ap-scraper/internal/store"
+	"ap/internal/jobs"
+	"ap/internal/store"
 )
 
 // ingestStore is the subset of Store needed to drive the scheduler itself.

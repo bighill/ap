@@ -8,9 +8,9 @@ import (
 	"net/http"
 	"time"
 
-	"ap-scraper/internal/model"
-	"ap-scraper/internal/parser"
-	"ap-scraper/internal/store"
+	"ap/internal/model"
+	"ap/internal/parser"
+	"ap/internal/store"
 )
 
 // IngestConfig controls a single ingest run.

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"ap-scraper/internal/model"
+	"ap/internal/model"
 )
 
 type stubLister struct {

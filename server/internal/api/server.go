@@ -7,9 +7,9 @@ import (
 	"path/filepath"
 	"time"
 
-	"ap-scraper/internal/api/handlers"
-	"ap-scraper/internal/config"
-	"ap-scraper/internal/store"
+	"ap/internal/api/handlers"
+	"ap/internal/config"
+	"ap/internal/store"
 
 	"github.com/gin-gonic/gin"
 )

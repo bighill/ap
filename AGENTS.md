@@ -16,7 +16,7 @@ When on the `main` branch, do not run `git commit` unless the user explicitly re
 
 ## Project shape
 
-- **Language / module:** Go 1.25+, module `ap-scraper`.
+- **Language / module:** Go 1.25+, module `ap`.
 - **Entry point:** `server/main.go` — single long-running binary: HTTP API + background scheduler (`golang.org/x/sync/errgroup`).
 - **No CLI:** The old `cmd/apnews` flow is gone; ingest is driven by the scheduler (and `server/internal/jobs`).
 

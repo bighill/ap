@@ -6,7 +6,7 @@ import (
 	"log"
 	"net/http"
 
-	"ap-scraper/internal/model"
+	"ap/internal/model"
 )
 
 // articleLister is the store surface needed for GET /articles (tests can pass a stub).

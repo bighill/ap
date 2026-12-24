@@ -8,11 +8,11 @@ import (
 	"os/signal"
 	"syscall"
 
-	"ap-scraper/internal/api"
-	"ap-scraper/internal/config"
-	"ap-scraper/internal/jobs"
-	"ap-scraper/internal/scheduler"
-	"ap-scraper/internal/store"
+	"ap/internal/api"
+	"ap/internal/config"
+	"ap/internal/jobs"
+	"ap/internal/scheduler"
+	"ap/internal/store"
 	"golang.org/x/sync/errgroup"
 )
 

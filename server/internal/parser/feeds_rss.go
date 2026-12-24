@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"ap-scraper/internal/model"
+	"ap/internal/model"
 )
 
 // ParseFeed extracts article metadata from an AP RSS feed (one of AP's verified

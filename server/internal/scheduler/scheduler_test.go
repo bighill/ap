@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"ap-scraper/internal/jobs"
+	"ap/internal/jobs"
 )
 
 type fakeStore struct {
