@@ -1,0 +1,165 @@
+:root {
+  color-scheme: dark light;
+  --bg: #000000;
+  --fg: #ececec;
+  --muted: #9a9a9a;
+  --border: #333;
+  --accent: #ececec;
+  --err: #ff6b7a;
+  
+  font-family: sans-serif;
+  line-height: 1.45;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f6f5f2;
+    --fg: #1a1a1a;
+    --muted: #5c5c5c;
+    --border: #d4d2cd;
+    --accent: #0d5cab;
+    --err: #a40018;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1.5rem clamp(1rem, 4vw, 2.5rem) 3rem;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+main {
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+.noscript {
+  color: var(--err);
+}
+
+.article-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.article-card {
+  margin: 0;
+  padding: 3rem 0;
+  background: none;
+  border: none;
+  overflow: hidden;
+  transition: opacity 0.25s ease, height 0.25s ease, padding 0.25s ease;
+}
+
+.article-card.is-removing {
+  opacity: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.count-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.count-btn {
+  all: unset;
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.count-btn:hover,
+.count-btn:focus-visible {
+  color: var(--fg);
+  text-decoration: underline;
+}
+
+.count-btn.is-active {
+  color: var(--fg);
+}
+
+.hide-btn,
+.unhide-btn {
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.article-card .hide-btn,
+.article-card .unhide-btn {
+  margin-top: 1rem;
+}
+
+.images-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.images-toggle input {
+  cursor: pointer;
+}
+
+a.title {
+  color: var(--accent);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a.title:hover,
+a.title:focus-visible {
+  text-decoration: underline;
+}
+
+.thumb-link {
+  display: block;
+  width: max-content;
+}
+
+.article-meta {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.article-blurb {
+  margin: 0.6rem 0 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.article-thumb {
+  margin-top: 0.75rem;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  display: block;
+  cursor: pointer;
+}

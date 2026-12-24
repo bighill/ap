@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AP</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/css.css">
+</head>
+<body>
+
+  <main>
+
+    <!-- list pane -->
+    <div id="list-view">
+      <!-- controls -->
+      <div id="controls" class="controls" hidden>
+        <span class="count-badge">
+          <button id="show-visible" class="count-btn" type="button"></button>
+          <span aria-hidden="true">|</span>
+          <button id="show-hidden" class="count-btn" type="button"></button>
+        </span>
+        <label class="images-toggle">
+          <input id="show-images" type="checkbox" checked>
+          <span>Images</span>
+        </label>
+      </div>
+      <ul id="list" class="article-list" hidden></ul>
+    </div>
+
+  </main>
+
+  <noscript>
+    <p class="noscript">JavaScript is required to load articles from this server.</p>
+  </noscript>
+
+  <script src="/js.js" defer></script>
+</body>
+</html>
