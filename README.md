@@ -12,6 +12,7 @@ apnews.com doesn't offer open API access, and its own pages are behind a Cloudfl
 - Stores articles locally in SQLite and keeps the last 2 days' worth
 - Serves the articles as JSON over HTTP and through the web UI in `web/` (served at `/`); clicking anywhere on an article opens the full story on apnews.com in a new tab
 - Articles can be hidden/unhidden; the `/articles` endpoint lists visible articles by default (`?hidden=1` shows hidden ones)
+- Installable as a PWA (`manifest.json` + a minimal service worker). The service worker caches nothing — every load hits the network; it exists only to make the app installable. Installing requires a secure context (HTTPS or `localhost`)
 
 Configuration is **static** in [`server/internal/config/config.go`](server/internal/config/config.go) (paths, listen address, intervals). Environment variables can be added later without changing this layout.
 
