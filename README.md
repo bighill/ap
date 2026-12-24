@@ -10,7 +10,6 @@ apnews.com doesn't offer open API access, and its own pages are behind a Cloudfl
 
 - Checks AP's RSS feeds (International News, U.S. News, Politics, Business & Finance, via AP's verified Flipboard account) for new articles every 2 hours; feeds are merged and deduplicated by canonical article URL
 - Stores articles locally in SQLite and keeps the last 2 days' worth
-- AP serves article pages behind a Cloudflare bot check (HTTP 403 to non-browser clients), so full article text is never fetched. Each entry links straight to the story on apnews.com; the app only stores the feed excerpt
 - Serves the articles as JSON over HTTP and through the web UI in `web/` (served at `/`); clicking a headline or thumbnail opens the full article on apnews.com in a new tab
 - Articles can be hidden/unhidden; the `/articles` endpoint lists visible articles by default (`?hidden=1` shows hidden ones)
 
