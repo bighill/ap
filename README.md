@@ -10,7 +10,7 @@ apnews.com doesn't offer open API access, and its own pages are behind a Cloudfl
 
 - Checks AP's RSS feeds (International News, U.S. News, Politics, Business & Finance, via AP's verified Flipboard account) for new articles every 2 hours; feeds are merged and deduplicated by canonical article URL
 - Stores articles locally in SQLite and keeps the last 2 days' worth
-- Serves the articles as JSON over HTTP and through the web UI in `web/` (served at `/`); clicking a headline or thumbnail opens the full article on apnews.com in a new tab
+- Serves the articles as JSON over HTTP and through the web UI in `web/` (served at `/`); clicking anywhere on an article opens the full story on apnews.com in a new tab
 - Articles can be hidden/unhidden; the `/articles` endpoint lists visible articles by default (`?hidden=1` shows hidden ones)
 
 Configuration is **static** in [`server/internal/config/config.go`](server/internal/config/config.go) (paths, listen address, intervals). Environment variables can be added later without changing this layout.

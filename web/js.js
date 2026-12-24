@@ -107,6 +107,13 @@
       li.className = "article-card";
       li.dataset.url = a.url;
 
+      li.addEventListener("click", function (event) {
+        if (event.target.closest("a, button")) return;
+        if (a.url) {
+          window.open(a.url, "_blank", "noopener,noreferrer");
+        }
+      });
+
       var title = document.createElement("a");
       title.className = "title";
       setArticleUrl(title, a.url);

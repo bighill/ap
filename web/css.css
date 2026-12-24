@@ -57,6 +57,7 @@ main {
   border: none;
   overflow: hidden;
   transition: opacity 0.25s ease, height 0.25s ease, padding 0.25s ease;
+  cursor: pointer;
 }
 
 .article-card.is-removing {
